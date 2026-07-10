@@ -1,0 +1,14 @@
+# JavaScript Console Methods and Scripting Types
+
+A simple web project demonstrating the integration of different JavaScript deployment styles and core browser console reporting methods.
+
+## Features Demonstrated
+*   **Inline JS:** Event handling directly on HTML elements.
+*   **Internal JS:** Script tags embedded inside the HTML head.
+*   **External JS:** Modular programming linking an independent `.js` file.
+*   **Console Tracking:** Execution of `console.log()`, `console.error()`, `console.table()`, and `console.trace()`.
+
+## Setup Instructions
+1. Clone or download this repository.
+2. Open `index.html` in any web browser.
+3. Press `F12` or right-click and select **Inspect** -> **Console** to view the outputs.
