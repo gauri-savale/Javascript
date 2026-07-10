@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Console Practical</title>
+    
+    <!-- 1. INTERNAL JAVASCRIPT -->
+    <style>
+        body { font-family: sans-serif; text-align: center; margin-top: 50px; }
+        button { padding: 10px 20px; font-size: 16px; cursor: pointer; }
+    </style>
+    <script>
+        // This runs automatically when the head loads
+        console.log("--- 1. Internal JS Loaded ---");
+        
+        // Creating a sample data object for console.table()
+        const environmentInfo = {
+            browser: navigator.userAgent,
+            language: navigator.language,
+            screenResolution: `${window.screen.width}x${window.screen.height}`,
+            onlineStatus: navigator.onLine ? "Online" : "Offline"
+        };
+        
+        // Displaying data using console.table()
+        console.table(environmentInfo);
+    </script>
+</head>
+<body>
+
+    <h1>Welcome to JavaScript Practical</h1>
+    <p>Open your browser console (F12) to see the logs.</p>
+
+    <!-- 2. INLINE JAVASCRIPT -->
+    <!-- Triggered directly by the user clicking the button -->
+    <button onclick="console.log('--- 2. Inline JS Triggered ---'); alert('Welcome to the webpage!');">
+        Click for Welcome Message
+    </button>
+    
+    <br><br>
+    <button onclick="triggerTrace()">Test Console Trace</button>
+
+    <!-- 3. EXTERNAL JAVASCRIPT LINK -->
+    <script src="script.js"></script>
+</body>
+</html>
